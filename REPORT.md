@@ -4,6 +4,8 @@
 
 # \## Project Information
 
+# 
+
 # \- Student ID: 2026201123
 
 # \- Domain: Online Courses
@@ -14,13 +16,19 @@
 
 # \## Data Generation
 
+# 
+
 # Generated sample CSV datasets for people, items, events and changes using the provided Python generator.
 
 # 
 
 # \## Database Design
 
+# 
+
 # Implemented a Star Schema consisting of:
+
+# 
 
 # \- dim\_date
 
@@ -38,11 +46,15 @@
 
 # \## Data Loading
 
+# 
+
 # Used Python and SQLAlchemy to load dimension and fact data from CSV files into PostgreSQL.
 
 # 
 
 # \## SCD Type 2
+
+# 
 
 # Implemented historical tracking of person changes using valid\_from, valid\_to and is\_current fields.
 
@@ -50,7 +62,11 @@
 
 # \## Analytical Queries
 
+# 
+
 # Implemented:
+
+# 
 
 # \- A: Monthly branch event count and revenue
 
@@ -67,6 +83,8 @@
 # 
 
 # \## SQL Injection
+
+# 
 
 # Demonstrated an unsafe SQL query and a safe parameterized query.
 
@@ -89,6 +107,8 @@
 # 
 
 # \## Conclusion
+
+# 
 
 # The project demonstrates data generation, dimensional modeling, ETL loading, historical data tracking, analytical SQL, query optimization and SQL injection prevention.
 
